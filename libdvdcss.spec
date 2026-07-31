@@ -6,7 +6,7 @@
 %define develname %mklibname -d dvdcss
 
 Name:		libdvdcss
-Version:	1.5.0
+Version:	1.6.0
 Release:	1
 Summary:	Library for accessing DVDs like block device usind deCSS if needed
 Group:		System/Libraries
