@@ -7,11 +7,11 @@
 
 Name:		libdvdcss
 Version:	1.6.0
-Release:	1
+Release:	2
 Summary:	Library for accessing DVDs like block device usind deCSS if needed
 Group:		System/Libraries
 License:	GPLv2+
-URL:		https://www.videolan.org/libdvdcss
+URL:		https://www.videolan.org/developers/libdvdcss.html
 Source0:   https://code.videolan.org/videolan/libdvdcss/-/archive/%{version}/libdvdcss-%{version}.tar.bz2
 #Source:		http://download.videolan.org/pub/libdvdcss/%{version}/%{name}-%{version}.tar.bz2
 BuildRequires: meson
